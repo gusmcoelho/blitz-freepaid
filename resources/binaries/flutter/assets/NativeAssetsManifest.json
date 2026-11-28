@@ -1,0 +1,1 @@
+{"format-version":[1,0,0],"native-assets":{"windows_x64":{"package:core/blitz_machine_id.dart":["system","core_native.dll"],"package:farsight/src/ffi/native_monitor_bindings.dart":["system","farsight_native.dll"]}}}
